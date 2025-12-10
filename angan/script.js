@@ -1,5 +1,5 @@
 const TEST = false;
-let worker = new Worker("worker.js", {type: "module"});
+let worker = new Worker("angan/worker.js", {type: "module"});
 let schedule = [];
 let firstLoad = true;
 

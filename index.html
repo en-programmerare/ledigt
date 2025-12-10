@@ -4,12 +4,12 @@
         <title>Lediga salar</title>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description" content="Tar reda på vilka salar som är lediga på Ångströmlaboratoriet, så att man kan hitta någonstans att plugga.">
+        <meta name="description" content="Tar reda på vilka salar som är lediga på Geocentrum, så att man kan hitta någonstans att plugga.">
         <link rel="stylesheet" href="style.css" type="text/css" media="all">
         <link rel="icon" href="angan.ico">
     </head>
     <body>
-        <h1>Lediga salar</h1>
+        <h1>Lediga salar &ndash; Geocentrum</h1>
         <form class="settings">
             <label for="starttid">Jag vill hitta en sal som är ledig mellan </label>
             <input name="starttid" type="time" id="starttid">
@@ -17,7 +17,7 @@
             <input name="sluttid" type="time" id="sluttid">.<br>
             <output id="skummaTider">Sluttiden måste vara senare än starttiden.</output>
         </form>
-        <p id="laddar">Hämtar data från Timeedit<output class="animeradLaddning">...</output></p>
+        <p id="laddar">Hämtar schema från Timeedit<output class="animeradLaddning">...</output></p>
         <p id="fel">Ett fel har uppstått.</p>
         <p id="upptaget">Inga salar lediga.</p>
         <div id="resultat">
@@ -33,7 +33,7 @@
 
         <noscript>Sidan fungerar inte utan Javascript. Pröva att aktivera Javascript i din webbläsares inställningar.</noscript>
 
-        <script type="module" src="script.js"> 
+        <script type="module" src="geo/script.js"> 
         </script>
     </body>
 </html>
