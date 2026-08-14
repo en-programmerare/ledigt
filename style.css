@@ -4,6 +4,14 @@ body {
     color: white;
 }
 
+a {
+    color: #eaa6ec;
+}
+
+a:hover {
+    color: #c389c4;
+}
+
 #laddar {
     display: none;
 }
